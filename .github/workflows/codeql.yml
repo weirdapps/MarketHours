@@ -29,7 +29,7 @@ jobs:
       # Keep every codeql-action step pinned to the SAME version.
       # A split fails the run with "Loaded a configuration file for version X,
       # but running version Y".
-      - uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934  # v4.39.5
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c  # v4.39.7
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.language == 'swift' && 'manual' || 'none' }}
@@ -41,4 +41,4 @@ jobs:
           -scheme MarketHours
           -destination 'platform=macOS'
           CODE_SIGNING_ALLOWED=NO
-      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934  # v4.39.5
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c  # v4.39.7
